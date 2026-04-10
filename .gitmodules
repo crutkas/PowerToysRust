@@ -1,0 +1,3 @@
+[submodule "awake"]
+	path = awake
+	url = https://github.com/crutkas/awake.git
